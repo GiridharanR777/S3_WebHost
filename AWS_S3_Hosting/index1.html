@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>🎓 Student Attendance Tracker</title>
+  <link rel="stylesheet" href="style1.css">
+  <script src="script1.js" defer></script>
+</head>
+<body>
+  <h2>🎓 Student Attendance Tracker</h2>
+
+  <!-- Student Add Form -->
+  <h3>Add New Student</h3>
+  <input type="text" id="rollInput" placeholder="Roll No">
+  <input type="text" id="nameInput" placeholder="Name">
+  <button onclick="addStudentForm()">➕ Add Student</button>
+
+  <br><br>
+  <label for="dateInput">📅 Select Date: </label>
+  <input type="date" id="dateInput">
+  <button onclick="saveAttendance()">💾 Save Attendance</button>
+  <button onclick="downloadCSV()">⬇️ Download CSV</button>
+
+  <h3>Student List</h3>
+  <table id="studentTable">
+    <thead>
+      <tr>
+        <th>Roll No</th>
+        <th>Name</th>
+        <th>Status</th>
+        <th>Action</th>
+      </tr>
+    </thead>
+    <tbody id="studentTableBody"></tbody>
+  </table>
+
+  <h3>📅 Filter by Date</h3>
+  <input type="text" id="filterDate" placeholder="dd-mm-yyyy">
+  <button onclick="filterByDate()">🔍 Filter</button>
+
+  <div id="attendanceReport"></div>
+</body>
+</html>

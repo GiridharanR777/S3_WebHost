@@ -1,0 +1,103 @@
+/* Background */
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+  background: linear-gradient(to right, #ff9a9e, #fad0c4, #fad390);
+  color: #222;
+}
+
+h1 {
+  text-align: center;
+  color: #fff;
+  background: #ff5733;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+h2 {
+  margin-top: 25px;
+  color: #1b1464;
+}
+
+.form-section, .attendance-section {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+input, button, select {
+  padding: 10px;
+  margin: 6px;
+  border-radius: 6px;
+  border: none;
+  font-size: 14px;
+}
+
+/* Buttons */
+.btn {
+  background: #009432;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  transform: scale(1.05);
+  opacity: 0.9;
+}
+
+.btn.save { background: #0652DD; }
+.btn.filter { background: #FFC312; color: black; }
+.btn.download { background: #EE5A24; }
+
+/* Table */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+  background: #fff;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+table, th, td {
+  border: 1px solid #ddd;
+  text-align: center;
+  padding: 10px;
+}
+
+th {
+  background: #6a89cc;
+  color: white;
+}
+
+/* Color-coded attendance */
+.present {
+  background: #78e08f;
+  font-weight: bold;
+  color: #1e3799;
+}
+
+.absent {
+  background: #e55039;
+  font-weight: bold;
+  color: white;
+}
+
+/* Report progress bar */
+.progress {
+  background: #dcdde1;
+  border-radius: 20px;
+  overflow: hidden;
+  margin: 8px 0;
+  height: 20px;
+}
+
+.progress-bar {
+  height: 100%;
+  text-align: center;
+  font-size: 12px;
+  font-weight: bold;
+  color: white;
+}
